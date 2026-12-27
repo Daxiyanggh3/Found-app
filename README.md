@@ -23,3 +23,11 @@ If you're browsing on your phone, it's recommended to add the website to your ho
 <p align="center">
   <img src="found-on-phone.jpg" alt="Found 添加到手机桌面" width="280">
 </p>
+
+<p align="center">
+  <a href="found-demo.mp4">
+    <img src="found-icon.png" alt="Found 演示视频" width="120">
+  </a>
+  <br>
+  <a href="found-demo.mp4">▶ 点击观看 Found 演示视频</a>
+</p>
