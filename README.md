@@ -15,3 +15,11 @@ If you're browsing on your phone, it's recommended to add the website to your ho
 <p align="center">
   <img src="mobile-fullscreen.jpg" alt="手机全屏浏览效果" width="280">
 </p>
+
+<p align="center">
+  <img src="found-icon.png" alt="Found 应用图标" width="200">
+</p>
+
+<p align="center">
+  <img src="found-on-phone.jpg" alt="Found 添加到手机桌面" width="280">
+</p>
