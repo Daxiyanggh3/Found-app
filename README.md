@@ -8,4 +8,10 @@
 
 本仓库只用于发布网站链接，不包含网站源码：`index.html` 是一个纯跳转页，`.nojekyll` 用于关闭 GitHub Pages 的 Jekyll 处理。
 
+若是手机浏览，建议将网站添加到桌面后再打开即可享受全屏浏览。
+
 If you're browsing on your phone, it's recommended to add the website to your home screen first and then open it to enjoy full-screen browsing.
+
+<p align="center">
+  <img src="mobile-fullscreen.jpg" alt="手机全屏浏览效果" width="280">
+</p>
