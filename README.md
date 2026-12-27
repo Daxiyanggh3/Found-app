@@ -1,0 +1,9 @@
+# Found
+
+一个关于「每个人都是一颗独一无二的星球」的网页小站。
+
+**在线访问：** https://a27df3ad5761ca997.app.workbuddy.host/?sharecode=6FGT4LQXN3
+
+**GitHub Pages 跳转入口：** https://daxiyanggh3.github.io/Found-app/ （打开后会自动跳转到上面的正式地址）
+
+本仓库只用于发布网站链接，不包含网站源码：`index.html` 是一个纯跳转页，`.nojekyll` 用于关闭 GitHub Pages 的 Jekyll 处理。
