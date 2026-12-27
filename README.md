@@ -7,3 +7,5 @@
 **GitHub Pages 跳转入口：** https://daxiyanggh3.github.io/Found-app/ （打开后会自动跳转到上面的正式地址）
 
 本仓库只用于发布网站链接，不包含网站源码：`index.html` 是一个纯跳转页，`.nojekyll` 用于关闭 GitHub Pages 的 Jekyll 处理。
+
+If you're browsing on your phone, it's recommended to add the website to your home screen first and then open it to enjoy full-screen browsing.
